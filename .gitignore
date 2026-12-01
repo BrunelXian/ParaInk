@@ -1,0 +1,26 @@
+# Local Codex state and configuration
+.codex/
+.agents/*
+!.agents/plugins/
+.agents/plugins/*
+!.agents/plugins/marketplace.json
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+auth.json
+
+# Generated work, environments and editor state
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.zip
+work/
+outputs/

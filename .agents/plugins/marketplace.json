@@ -1,0 +1,20 @@
+{
+  "name": "paraink-preview",
+  "interface": {
+    "displayName": "ParaInk Public Preview"
+  },
+  "plugins": [
+    {
+      "name": "paraink",
+      "source": {
+        "source": "local",
+        "path": "./plugins/paraink"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

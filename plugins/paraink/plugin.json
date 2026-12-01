@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "paraink",
+  "version": "0.4.0",
+  "license": "MIT",
+  "description": "Draw and revise scientific schematics in the ParaInk style.",
+  "homepage": "https://github.com/BrunelXian/ParaInk",
+  "repository": "https://github.com/BrunelXian/ParaInk",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ParaInk",
+        "shortDescription": "Hand-drawn scientific diagrams",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Illustrate how gravity filtration separates sand from water.",
+          "Draw a water-treatment process from intake to storage.",
+          "Redraw my attached diagram, preserving its labels and connections."
+        ]
+      }
+    }
+  }
+}
