@@ -1,10 +1,21 @@
 <div align="center">
 
-<img src="assets/branding/paraink.svg" width="64" height="64" alt="">
+<img src="assets/branding/paraink.svg" width="96" height="96" alt="ParaInk logo: a hand-lettered P with a gold pen nib on layered paper">
 
 # ParaInk
 
-Reproducible hand-drawn diagrams, guided by scientific clarity and visual restraint.
+**A Codex Skill for Hand-drawn Scientific & Workflow Diagrams**
+
+*Hand-drawn by design. Reproducible by code.*
+
+[![Release v0.4.0][release-badge]][release] [![Codex Skill][skill-badge]](plugins/paraink/skills/paraink/SKILL.md) [![Public Preview][preview-badge]](CHANGELOG.md)
+
+[Installation](https://github.com/BrunelXian/ParaInk/blob/v0.4.0/README.md#install-in-codex) · [Try it](https://github.com/BrunelXian/ParaInk/blob/v0.4.0/README.md#try-it) · [Explore source](plugins/paraink/)
+
+[release]: https://github.com/BrunelXian/ParaInk/releases/tag/v0.4.0
+[release-badge]: https://img.shields.io/badge/Release-v0.4.0-426965?labelColor=495650
+[skill-badge]: https://img.shields.io/badge/Codex_Skill-556B55
+[preview-badge]: https://img.shields.io/badge/Public_Preview-80653D
 
 </div>
 
