@@ -19,7 +19,24 @@
 
 </div>
 
-ParaInk is a skills-only plugin for Codex. Give it a scientific question, a process, or a figure to redraw or review. It uses simple shapes, restrained Bézier strokes and short labels to make relationships visible. Axes, vectors and measured data keep their geometry.
+## 1. What is ParaInk?
+
+ParaInk is a Codex skill for turning scientific ideas and workflows into editable diagrams. Start with a description or an existing figure. The Python renderer and JSON configuration let you revise the drawing and reproduce it later.
+
+<p>
+  <a href="assets/readme/principles/principles-grid.svg"><picture>
+    <source media="(max-width: 767px)" srcset="assets/readme/principles/principles-stack.svg">
+    <img src="assets/readme/principles/principles-grid.svg" alt="Four ParaInk principles illustrated by a spring model, a Bézier leaf, drawing methods and an editable SVG.">
+  </picture></a>
+</p>
+
+<!-- AGENT-READABLE DIAGRAM SUMMARY: ParaInk's four core strengths.
+Scientific Clarity: on the same ideal linear spring, a green circle marks F and an ochre diamond marks 2F. Matching points on the load–extension line show that doubling the static load doubles the extension from the unloaded length. The plot is labelled “Schematic”.
+Aesthetic Restraint: a pen meets a pale blue leaf. An anchor and its tangent handles show how the Bézier curve shapes the leaf's edge.
+Flexible Creation: describe a figure in words, map a workflow, redraw a reference image or refine an existing drawing.
+Reproducible Output: render.py and figure.json together produce figure.svg, shown as a leaf with editable anchors.
+These cards illustrate product capabilities. No experimental data are plotted.
+-->
 
 ![A gravity filtration setup with an inset showing sand held by the filter paper and water passing through it.](assets/gravity-filtration.png)
 
