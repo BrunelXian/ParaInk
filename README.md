@@ -1,6 +1,12 @@
+<div align="center">
+
+<img src="assets/branding/paraink.svg" width="64" height="64" alt="">
+
 # ParaInk
 
 Reproducible hand-drawn diagrams, guided by scientific clarity and visual restraint.
+
+</div>
 
 ParaInk is a skills-only plugin for Codex. Give it a scientific question, a process, or a figure to redraw or review. It uses simple shapes, restrained Bézier strokes and short labels to make relationships visible. Axes, vectors and measured data keep their geometry.
 
