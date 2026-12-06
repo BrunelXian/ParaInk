@@ -38,13 +38,55 @@ Reproducible Output: render.py and figure.json together produce figure.svg, show
 These cards illustrate product capabilities. No experimental data are plotted.
 -->
 
-![A gravity filtration setup with an inset showing sand held by the filter paper and water passing through it.](assets/gravity-filtration.png)
+## 2. What Can ParaInk Do?
 
-*Gravity filtration.* The inset connects the laboratory setup to the separation mechanism. The blue arrows show where the water goes.
+These two redraws show how a change in scale or layout can make a scientific diagram easier to read.
 
-![A book publishing workflow showing editorial decisions, parallel work, revision loops and distribution.](assets/book-publication.png)
+### A. Refine scientific schematics
 
-*From a book idea to publication.* Solid arrows carry work forward. Dashed arrows show where an editorial decision sends it back for revision. Both illustrations are original ParaInk exports with Chinese labels.
+Both drawings show gravity filtration. The redraw pairs the apparatus with a cross-section of the filter paper.
+
+<p align="center">
+  <strong>Before</strong><br>
+  <a href="assets/readme/comparisons/gravity-filtration-before.png"><img src="assets/readme/comparisons/gravity-filtration-before.png" width="360" alt="A funnel holds the residue on filter paper while drops of filtrate fall into a flask."></a>
+</p>
+
+<p align="center">
+  <strong>After</strong><br>
+  <a href="assets/readme/comparisons/gravity-filtration-after.png"><picture>
+    <source media="(max-width: 600px)" srcset="assets/readme/comparisons/gravity-filtration-mobile.png">
+    <img src="assets/readme/comparisons/gravity-filtration-after.png" width="838" alt="A sand–water mixture runs down a glass rod into a funnel. A circular inset shows sand retained on the paper and water passing through.">
+  </picture></a>
+</p>
+
+*In the close-up, gold grains stay on one side of the paper while blue arrows trace the water through it.*
+
+### B. Restructure mechanism diagrams
+
+The wider forest diagram gives radiation, heat exchange and wind their own space along the canopy, with soil heat transfer below.
+
+<p align="center">
+  <strong>Before</strong><br>
+  <a href="assets/readme/comparisons/forest-exchange-before.png"><img src="assets/readme/comparisons/forest-exchange-before.png" width="360" alt="Radiation arrows, vertically labelled heat fluxes and a wind profile sit above the trees. A soil temperature profile sits below."></a>
+</p>
+
+<p align="center">
+  <strong>After</strong><br>
+  <a href="assets/readme/comparisons/forest-exchange-after.png"><picture>
+    <source media="(max-width: 600px)" srcset="assets/readme/comparisons/forest-exchange-mobile.png">
+    <img src="assets/readme/comparisons/forest-exchange-after.png" width="838" alt="Radiation arrows span the left canopy. Two labelled resistance diagrams and a wind profile sit to the right, above a separate soil layer.">
+  </picture></a>
+</p>
+
+*Horizontal labels identify the two heat fluxes. Only the latent heat branch includes surface resistance (rₛ).*
+
+### C. How ParaInk works
+
+The filtration sketch follows six stages, including a visual check of the filter detail before delivery.
+
+<p align="center">
+  <img src="assets/readme/workflow.svg" width="600" alt="A filtration sketch moves through Assess, Complete, Design, Render, Critique and Deliver.">
+</p>
 
 ## Install in Codex
 
