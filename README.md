@@ -44,19 +44,24 @@ These cards illustrate product capabilities. No experimental data are plotted.
 
 ### How ParaInk Works
 
-The workflow follows a filtration sketch from the initial brief to an editable figure and its source files.
-
 <p align="center">
-  <img src="assets/readme/workflow.svg" width="600" alt="A filtration sketch moves through Assess, Complete, Design, Render, Critique and Deliver.">
+  <a href="assets/readme/workflow.svg"><img src="assets/readme/workflow.svg" width="1060" alt="Six stages from Assess through Complete, Design, Render and Critique to Deliver. A dashed arrow returns from Critique to Design for revision if needed."></a>
 </p>
+
+<!-- AGENT-READABLE DIAGRAM SUMMARY: The six stages run left to right. Critique leads to Deliver when the figure is ready. The dashed “Revise if needed” arrow returns to Design. -->
 
 ### A. Text to Figure — Gravity Filtration
 
-> **Example prompt**<br>Use ParaInk to illustrate gravity filtration of a sand–water mixture. Show the glass stirring rod, funnel, filter paper, support stand and receiving beaker. Include a close-up of the filter paper showing sand grains being retained while water passes through. Keep the scientific relationships accurate and use restrained hand-drawn strokes.
+This example prompt describes the apparatus and asks for a close-up of the filter paper.
 
-[![Gravity filtration of a sand–water mixture. A close-up shows the filter paper retaining sand while water passes through and collects in the beaker.](assets/readme/comparisons/gravity-filtration-after.png)](https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/gravity-filtration-after.png)
+<p align="center">
+  <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/gravity-filtration-after.png"><picture>
+    <source media="(max-width: 767px)" srcset="assets/readme/comparisons/gravity-filtration-prompt-stack.png">
+    <img src="assets/readme/comparisons/gravity-filtration-prompt-asymmetric.png" alt="Before — Example prompt: Use ParaInk to draw gravity filtration of sand and water. Show the apparatus and a filter-paper close-up explaining how sand is retained while water passes through. After — The full apparatus and a filter-paper cross-section.">
+  </picture></a>
+</p>
 
-<!-- AGENT-READABLE DIAGRAM SUMMARY: Text to Figure uses a natural-language description as input. This teaching prompt illustrates how to request the finished gravity filtration schematic. -->
+<!-- AGENT-READABLE DIAGRAM SUMMARY: The Before panel contains a teaching prompt based on the finished figure. The After panel shows the apparatus and the filter paper retaining sand as water passes into the beaker. -->
 
 ### B. Image to Figure — Forest Exchange
 
@@ -65,7 +70,7 @@ Provide an existing scientific diagram, and ParaInk can redraw it in a restraine
 <p align="center">
   <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/forest-exchange-comparison-asymmetric.png"><picture>
     <source media="(max-width: 767px)" srcset="assets/readme/comparisons/forest-exchange-comparison-stack.png">
-    <img src="assets/readme/comparisons/forest-exchange-comparison-asymmetric.png" alt="Forest exchange reference diagram followed by the ParaInk redraw, with radiation, latent and sensible heat fluxes, and wind speed arranged across the canopy.">
+    <img src="assets/readme/comparisons/forest-exchange-comparison-asymmetric.png" alt="Before — Forest canopy reference diagram. After — ParaInk redraw with radiation, latent and sensible heat fluxes, and wind speed arranged across the canopy.">
   </picture></a>
 </p>
 
