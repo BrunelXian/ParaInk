@@ -12,6 +12,8 @@
 
 [Installation](#install-in-codex) · [Try it](#try-it--your-first-figure) · [Explore source](plugins/paraink/)
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 [release]: https://github.com/BrunelXian/ParaInk/releases/tag/v0.4.0
 [release-badge]: https://img.shields.io/badge/Release-v0.4.0-426965?labelColor=495650
 [skill-badge]: https://img.shields.io/badge/Codex_Skill-556B55
