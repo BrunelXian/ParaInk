@@ -124,6 +124,14 @@ Ask for changes in the same chat using everyday language.
 
 To reproduce the figure, edit the JSON and rerun the Python renderer. You’ll need a suitable Python environment and an SVG viewer. Text spacing can vary with the fonts and viewer. Check scientific assumptions, measurements and conclusions before publication.
 
-If a connection is misleading, a label is hard to read, or installation fails, please include the prompt, Codex version and a shareable example in a [GitHub issue](https://github.com/BrunelXian/ParaInk/issues).
+## 4. Author & Contributing
 
-The plugin and example images are available under the [MIT License](LICENSE).
+**Author & Maintainer:** [BrunelXian](https://github.com/BrunelXian)
+
+We welcome [pull requests](https://github.com/BrunelXian/ParaInk/pulls) from developers who want to improve ParaInk. See the [contributors page](https://github.com/BrunelXian/ParaInk/graphs/contributors) for the contribution history.
+
+Researchers are invited to test ParaInk on real scientific problems. Use [GitHub Issues](https://github.com/BrunelXian/ParaInk/issues) to suggest improvements or report drawing errors, misleading scientific details, or compatibility problems. For bug reports, include your prompt, Codex version and a shareable example when possible.
+
+## 5. License
+
+ParaInk is released under the [MIT License](LICENSE).
