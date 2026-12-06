@@ -45,11 +45,11 @@ These cards illustrate product capabilities. No experimental data are plotted.
 The [original gravity filtration diagram](assets/readme/comparisons/gravity-filtration-before.png) labels the residue and filtrate. The [redraw](assets/readme/comparisons/gravity-filtration-after.png) adds a cross-section of the filter paper beside the apparatus.
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/gravity-filtration-comparison.png"><picture>
+  <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/gravity-filtration-comparison-asymmetric.svg"><picture>
     <source media="(max-width: 600px)" srcset="assets/readme/comparisons/gravity-filtration-comparison-stack.png">
-    <img src="assets/readme/comparisons/gravity-filtration-comparison.png" width="838" alt="Gravity filtration before and after. The redraw adds a close-up of sand caught on the filter paper as water passes through.">
+    <img src="assets/readme/comparisons/gravity-filtration-comparison-asymmetric.svg" width="838" alt="Gravity filtration before and after. The redraw adds a close-up of sand caught on the filter paper as water passes through.">
   </picture></a><br>
-  <sub><a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/gravity-filtration-comparison.png">View full-size image</a> · <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/gravity-filtration-comparison-stack.png">View full-size mobile layout</a></sub>
+  <sub><a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/gravity-filtration-comparison-asymmetric.svg">View full-size image</a> · <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/gravity-filtration-comparison-stack.png">View full-size mobile layout</a></sub>
 </p>
 
 *In the [filter-paper detail](assets/readme/comparisons/gravity-filtration-mobile.png), blue arrows cross the paper while sand grains stay on its upper face.*
