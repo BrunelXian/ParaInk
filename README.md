@@ -49,7 +49,7 @@ The [original gravity filtration diagram](assets/readme/comparisons/gravity-filt
     <source media="(max-width: 600px)" srcset="assets/readme/comparisons/gravity-filtration-comparison-stack.png">
     <img src="assets/readme/comparisons/gravity-filtration-comparison.png" width="838" alt="Gravity filtration before and after. The redraw adds a close-up of sand caught on the filter paper as water passes through.">
   </picture></a><br>
-  <sub><a href="assets/readme/comparisons/gravity-filtration-comparison-stack.png?raw=1">View full-size mobile layout</a></sub>
+  <sub><a href="assets/readme/comparisons/gravity-filtration-comparison.png?raw=1">View full-size image</a> · <a href="assets/readme/comparisons/gravity-filtration-comparison-stack.png?raw=1">View full-size mobile layout</a></sub>
 </p>
 
 *In the [filter-paper detail](assets/readme/comparisons/gravity-filtration-mobile.png), blue arrows cross the paper while sand grains stay on its upper face.*
@@ -63,7 +63,7 @@ The [original forest exchange diagram](assets/readme/comparisons/forest-exchange
     <source media="(max-width: 600px)" srcset="assets/readme/comparisons/forest-exchange-comparison-stack.png">
     <img src="assets/readme/comparisons/forest-exchange-comparison.png" width="838" alt="Forest exchange before and after. The redraw aligns two labelled heat-flux branches between the radiation arrows and the wind profile.">
   </picture></a><br>
-  <sub><a href="assets/readme/comparisons/forest-exchange-comparison-stack.png?raw=1">View full-size mobile layout</a></sub>
+  <sub><a href="assets/readme/comparisons/forest-exchange-comparison.png?raw=1">View full-size image</a> · <a href="assets/readme/comparisons/forest-exchange-comparison-stack.png?raw=1">View full-size mobile layout</a></sub>
 </p>
 
 *The [two heat-flux branches](assets/readme/comparisons/forest-exchange-mobile.png) share aerodynamic resistance (rₐ), and only the latent heat branch includes surface resistance (rₛ).*
