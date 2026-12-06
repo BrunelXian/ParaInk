@@ -40,45 +40,31 @@ These cards illustrate product capabilities. No experimental data are plotted.
 
 ## 2. What Can ParaInk Do?
 
-These two redraws show how a change in scale or layout can make a scientific diagram easier to read.
-
 ### A. Refine scientific schematics
 
-Both drawings show gravity filtration. The redraw pairs the apparatus with a cross-section of the filter paper.
+The [original gravity filtration diagram](assets/readme/comparisons/gravity-filtration-before.png) labels the residue and filtrate. The [redraw](assets/readme/comparisons/gravity-filtration-after.png) adds a cross-section of the filter paper beside the apparatus.
 
 <p align="center">
-  <strong>Before</strong><br>
-  <a href="assets/readme/comparisons/gravity-filtration-before.png"><img src="assets/readme/comparisons/gravity-filtration-before.png" width="360" alt="A funnel holds the residue on filter paper while drops of filtrate fall into a flask."></a>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/readme/comparisons/gravity-filtration-comparison-stack.png">
+    <img src="assets/readme/comparisons/gravity-filtration-comparison.png" width="838" alt="Gravity filtration before and after. The redraw adds a close-up of sand caught on the filter paper as water passes through.">
+  </picture>
 </p>
 
-<p align="center">
-  <strong>After</strong><br>
-  <a href="assets/readme/comparisons/gravity-filtration-after.png"><picture>
-    <source media="(max-width: 600px)" srcset="assets/readme/comparisons/gravity-filtration-mobile.png">
-    <img src="assets/readme/comparisons/gravity-filtration-after.png" width="838" alt="A sand–water mixture runs down a glass rod into a funnel. A circular inset shows sand retained on the paper and water passing through.">
-  </picture></a>
-</p>
-
-*In the close-up, gold grains stay on one side of the paper while blue arrows trace the water through it.*
+*In the [filter-paper detail](assets/readme/comparisons/gravity-filtration-mobile.png), blue arrows cross the paper while sand grains stay on its upper face.*
 
 ### B. Restructure mechanism diagrams
 
-The wider forest diagram gives radiation, heat exchange and wind their own space along the canopy, with soil heat transfer below.
+The [original forest exchange diagram](assets/readme/comparisons/forest-exchange-before.png) places several vertical labels above the trees. The [redraw](assets/readme/comparisons/forest-exchange-after.png) groups radiation, heat exchange and wind from left to right along the canopy.
 
 <p align="center">
-  <strong>Before</strong><br>
-  <a href="assets/readme/comparisons/forest-exchange-before.png"><img src="assets/readme/comparisons/forest-exchange-before.png" width="360" alt="Radiation arrows, vertically labelled heat fluxes and a wind profile sit above the trees. A soil temperature profile sits below."></a>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/readme/comparisons/forest-exchange-comparison-stack.png">
+    <img src="assets/readme/comparisons/forest-exchange-comparison.png" width="838" alt="Forest exchange before and after. The redraw aligns two labelled heat-flux branches between the radiation arrows and the wind profile.">
+  </picture>
 </p>
 
-<p align="center">
-  <strong>After</strong><br>
-  <a href="assets/readme/comparisons/forest-exchange-after.png"><picture>
-    <source media="(max-width: 600px)" srcset="assets/readme/comparisons/forest-exchange-mobile.png">
-    <img src="assets/readme/comparisons/forest-exchange-after.png" width="838" alt="Radiation arrows span the left canopy. Two labelled resistance diagrams and a wind profile sit to the right, above a separate soil layer.">
-  </picture></a>
-</p>
-
-*Horizontal labels identify the two heat fluxes. Only the latent heat branch includes surface resistance (rₛ).*
+*The [two heat-flux branches](assets/readme/comparisons/forest-exchange-mobile.png) share aerodynamic resistance (rₐ), and only the latent heat branch includes surface resistance (rₛ).*
 
 ### C. How ParaInk works
 
