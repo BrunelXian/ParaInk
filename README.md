@@ -42,33 +42,34 @@ These cards illustrate product capabilities. No experimental data are plotted.
 
 ## 2. What Can ParaInk Do?
 
-### A. Scientific Schematics
+### How ParaInk Works
 
-Turn a scientific description into a clear, editable illustration.
-
-> **Example prompt**<br>Use ParaInk to draw a gravity filtration setup for separating sand from water. Show the glass stirring rod, funnel, filter paper, support stand and receiving beaker. Add a close-up showing sand grains retained by the filter paper while water passes through. Use restrained hand-drawn strokes and keep the science accurate.
-
-[![Gravity filtration apparatus with a filter-paper close-up showing sand retained as water passes through into a beaker.](assets/readme/comparisons/gravity-filtration-after.png)](https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/gravity-filtration-after.png)
-
-<!-- AGENT-READABLE DIAGRAM SUMMARY: The example prompt describes the finished gravity filtration schematic. A glass rod guides the sand–water mixture into the supported funnel. The inset shows retained sand grains and water passing through the filter paper. -->
-
-### B. Mechanism Diagrams
-
-Organize complex scientific mechanisms into readable visual relationships.
-
-> **Example prompt**<br>Use ParaInk to illustrate energy and momentum exchange in a forest canopy. Include direct and diffuse solar radiation, reflected radiation, longwave radiation, latent and sensible heat fluxes, wind speed, and soil heat flux. Organize the processes clearly across the canopy, preserve the scientific relationships, and use a restrained hand-drawn style. Mark conceptual profiles as schematic.
-
-[![Forest canopy showing radiation, latent and sensible heat fluxes, and soil heat flux, with schematic wind-speed and soil-temperature profiles.](assets/readme/comparisons/forest-exchange-after.png)](https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/forest-exchange-after.png)
-
-<!-- AGENT-READABLE DIAGRAM SUMMARY: The example prompt describes the finished forest canopy diagram. Radiation arrows and two heat-flux branches sit above the trees. The wind-speed and soil-temperature profiles are marked schematic, and an arrow shows heat flux into the soil. -->
-
-### C. How ParaInk works
-
-The filtration sketch follows six stages, including a visual check of the filter detail before delivery.
+The workflow follows a filtration sketch from the initial brief to an editable figure and its source files.
 
 <p align="center">
   <img src="assets/readme/workflow.svg" width="600" alt="A filtration sketch moves through Assess, Complete, Design, Render, Critique and Deliver.">
 </p>
+
+### A. Text to Figure — Gravity Filtration
+
+> **Example prompt**<br>Use ParaInk to illustrate gravity filtration of a sand–water mixture. Show the glass stirring rod, funnel, filter paper, support stand and receiving beaker. Include a close-up of the filter paper showing sand grains being retained while water passes through. Keep the scientific relationships accurate and use restrained hand-drawn strokes.
+
+[![Gravity filtration of a sand–water mixture. A close-up shows the filter paper retaining sand while water passes through and collects in the beaker.](assets/readme/comparisons/gravity-filtration-after.png)](https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/gravity-filtration-after.png)
+
+<!-- AGENT-READABLE DIAGRAM SUMMARY: Text to Figure uses a natural-language description as input. This teaching prompt illustrates how to request the finished gravity filtration schematic. -->
+
+### B. Image to Figure — Forest Exchange
+
+Provide an existing scientific diagram, and ParaInk can redraw it in a restrained hand-drawn style while preserving its essential scientific relationships.
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/forest-exchange-comparison-asymmetric.png"><picture>
+    <source media="(max-width: 767px)" srcset="assets/readme/comparisons/forest-exchange-comparison-stack.png">
+    <img src="assets/readme/comparisons/forest-exchange-comparison-asymmetric.png" alt="Forest exchange reference diagram followed by the ParaInk redraw, with radiation, latent and sensible heat fluxes, and wind speed arranged across the canopy.">
+  </picture></a>
+</p>
+
+<!-- AGENT-READABLE DIAGRAM SUMMARY: Image to Figure uses an existing diagram as input. ParaInk reconstructs the forest canopy exchanges from that reference. This example and the text-input filtration example demonstrate two independent ways to start a figure. -->
 
 ## 3. Installation & Quick Start
 
