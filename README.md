@@ -42,48 +42,25 @@ These cards illustrate product capabilities. No experimental data are plotted.
 
 ## 2. What Can ParaInk Do?
 
-### Example: Gravity Filtration
+### A. Scientific Schematics
 
-These two teaching prompts show how to describe a setup and then ask for a specific revision.
+Turn a scientific description into a clear, editable illustration.
 
-#### Step 01 — Describe
+> **Example prompt**<br>Use ParaInk to draw a gravity filtration setup for separating sand from water. Show the glass stirring rod, funnel, filter paper, support stand and receiving beaker. Add a close-up showing sand grains retained by the filter paper while water passes through. Use restrained hand-drawn strokes and keep the science accurate.
 
-<p align="center">
-  <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/gravity-filtration-before.png"><picture>
-    <source media="(max-width: 767px)" srcset="assets/readme/gravity-filtration/describe-stack.svg">
-    <img src="assets/readme/gravity-filtration/describe.svg" width="838" alt="Example prompt: Illustrate gravity filtration of a sand–water mixture. Label the funnel, filter paper, residue and filtrate. Show the separation process clearly. The reference shows residue in the funnel and filtrate collecting in a flask.">
-  </picture></a>
-</p>
+[![Gravity filtration apparatus with a filter-paper close-up showing sand retained as water passes through into a beaker.](assets/readme/comparisons/gravity-filtration-after.png)](https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/gravity-filtration-after.png)
 
-*The supplied diagram illustrates the starting point. Its creation method and original prompt are undocumented.*
+<!-- AGENT-READABLE DIAGRAM SUMMARY: The example prompt describes the finished gravity filtration schematic. A glass rod guides the sand–water mixture into the supported funnel. The inset shows retained sand grains and water passing through the filter paper. -->
 
-<p align="center">↓</p>
+### B. Mechanism Diagrams
 
-#### Step 02 — Refine with ParaInk
+Organize complex scientific mechanisms into readable visual relationships.
 
-<p align="center">
-  <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/gravity-filtration-after.png"><picture>
-    <source media="(max-width: 767px)" srcset="assets/readme/gravity-filtration/refine-stack.svg">
-    <img src="assets/readme/gravity-filtration/refine.svg" width="838" alt="Example prompt: Refine this diagram with ParaInk. Add a glass stirring rod, a supporting stand and a close-up of the filter paper. Show sand grains being retained while water passes through. Improve visual hierarchy, keep the science accurate, and use restrained hand-drawn strokes. The finished figure shows the apparatus and a filter-paper cross-section.">
-  </picture></a>
-</p>
+> **Example prompt**<br>Use ParaInk to illustrate energy and momentum exchange in a forest canopy. Include direct and diffuse solar radiation, reflected radiation, longwave radiation, latent and sensible heat fluxes, wind speed, and soil heat flux. Organize the processes clearly across the canopy, preserve the scientific relationships, and use a restrained hand-drawn style. Mark conceptual profiles as schematic.
 
-*The finished figure is an English edition of the existing ParaInk apparatus drawing. In the inset, water passes through the paper while sand stays on its upper face.*
+[![Forest canopy showing radiation, latent and sensible heat fluxes, and soil heat flux, with schematic wind-speed and soil-temperature profiles.](assets/readme/comparisons/forest-exchange-after.png)](https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/forest-exchange-after.png)
 
-<!-- AGENT-READABLE DIAGRAM SUMMARY: Both prompts are teaching examples. Step 01 pairs a description with a supplied reference of undocumented origin. Step 02 pairs a revision request with the approved English figure, typeset from the existing apparatus drawing. The inset shows the same separation at the filter-paper surface. -->
-
-### B. Restructure mechanism diagrams
-
-The [original forest exchange diagram](assets/readme/comparisons/forest-exchange-before.png) places several vertical labels above the trees. The [redraw](assets/readme/comparisons/forest-exchange-after.png) groups radiation, heat exchange and wind from left to right along the canopy.
-
-<p align="center">
-  <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/forest-exchange-comparison-asymmetric.png"><picture>
-    <source media="(max-width: 600px)" srcset="assets/readme/comparisons/forest-exchange-comparison-stack.png">
-    <img src="assets/readme/comparisons/forest-exchange-comparison-asymmetric.svg" width="838" alt="Forest exchange before and after. The redraw aligns two labelled heat-flux branches between the radiation arrows and the wind profile.">
-  </picture></a>
-</p>
-
-*The [two heat-flux branches](assets/readme/comparisons/forest-exchange-mobile.png) share aerodynamic resistance (rₐ), and only the latent heat branch includes surface resistance (rₛ).*
+<!-- AGENT-READABLE DIAGRAM SUMMARY: The example prompt describes the finished forest canopy diagram. Radiation arrows and two heat-flux branches sit above the trees. The wind-speed and soil-temperature profiles are marked schematic, and an arrow shows heat flux into the soil. -->
 
 ### C. How ParaInk works
 
