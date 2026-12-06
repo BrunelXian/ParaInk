@@ -1,0 +1,31 @@
+{
+  "canvas": {
+    "desktop": {"width": 838, "prompt_width": 258, "gap": 20, "line_length": 30},
+    "mobile": {"width": 344, "prompt_width": 344, "gap": 12, "line_length": 42}
+  },
+  "palette": {
+    "paper": "#FBFAF5",
+    "ink": "#292D2B",
+    "sage": "#426746",
+    "stroke": "#B9C3B9"
+  },
+  "steps": [
+    {
+      "name": "describe",
+      "title": "Step 01 — Describe",
+      "prompt": "Illustrate gravity filtration of a sand–water mixture. Label the funnel, filter paper, residue and filtrate. Show the separation process clearly.",
+      "description": "An example prompt accompanies a supplied reference diagram. A funnel holds residue on filter paper while filtrate collects in a flask. The reference has no documented generation prompt.",
+      "result": "gravity-filtration-before.png",
+      "desktop_result_height": 320
+    },
+    {
+      "name": "refine",
+      "title": "Step 02 — Refine with ParaInk",
+      "prompt": "Refine this diagram with ParaInk. Add a glass stirring rod, a supporting stand and a close-up of the filter paper. Show sand grains being retained while water passes through. Improve visual hierarchy, keep the science accurate, and use restrained hand-drawn strokes.",
+      "description": "An example revision prompt accompanies the approved English ParaInk illustration. A rod guides the mixture into a supported funnel. The inset shows grains retained on the paper and water passing through it.",
+      "result": "gravity-filtration-after.png",
+      "mobile_detail": "gravity-filtration-mobile.png",
+      "desktop_result_height": 410
+    }
+  ]
+}

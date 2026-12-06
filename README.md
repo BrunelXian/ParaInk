@@ -38,21 +38,39 @@ Reproducible Output: render.py and figure.json together produce figure.svg, show
 These cards illustrate product capabilities. No experimental data are plotted.
 -->
 
+**No AI image-generation watermarks.** ParaInk's code-based SVG renderer does not add image-model watermarks to its output.
+
 ## 2. What Can ParaInk Do?
 
-### A. Refine scientific schematics
+### Example: Gravity Filtration
 
-The [original gravity filtration diagram](assets/readme/comparisons/gravity-filtration-before.png) labels the residue and filtrate. The [redraw](assets/readme/comparisons/gravity-filtration-after.png) adds a cross-section of the filter paper beside the apparatus.
+These two teaching prompts show how to describe a setup and then ask for a specific revision.
+
+#### Step 01 — Describe
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/gravity-filtration-comparison-asymmetric.png"><picture>
-    <source media="(max-width: 600px)" srcset="assets/readme/comparisons/gravity-filtration-comparison-stack.png">
-    <img src="assets/readme/comparisons/gravity-filtration-comparison-asymmetric.png" width="838" alt="Gravity filtration before and after. The redraw adds a close-up of sand caught on the filter paper as water passes through.">
-  </picture></a><br>
-  <sub><a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/gravity-filtration-comparison-asymmetric.png">View full-size image</a> · <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/gravity-filtration-comparison-stack.png">View full-size mobile layout</a></sub>
+  <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/gravity-filtration-before.png"><picture>
+    <source media="(max-width: 767px)" srcset="assets/readme/gravity-filtration/describe-stack.svg">
+    <img src="assets/readme/gravity-filtration/describe.svg" width="838" alt="Example prompt: Illustrate gravity filtration of a sand–water mixture. Label the funnel, filter paper, residue and filtrate. Show the separation process clearly. The reference shows residue in the funnel and filtrate collecting in a flask.">
+  </picture></a>
 </p>
 
-*In the [filter-paper detail](assets/readme/comparisons/gravity-filtration-mobile.png), blue arrows cross the paper while sand grains stay on its upper face.*
+*The supplied diagram illustrates the starting point. Its creation method and original prompt are undocumented.*
+
+<p align="center">↓</p>
+
+#### Step 02 — Refine with ParaInk
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/gravity-filtration-after.png"><picture>
+    <source media="(max-width: 767px)" srcset="assets/readme/gravity-filtration/refine-stack.svg">
+    <img src="assets/readme/gravity-filtration/refine.svg" width="838" alt="Example prompt: Refine this diagram with ParaInk. Add a glass stirring rod, a supporting stand and a close-up of the filter paper. Show sand grains being retained while water passes through. Improve visual hierarchy, keep the science accurate, and use restrained hand-drawn strokes. The finished figure shows the apparatus and a filter-paper cross-section.">
+  </picture></a>
+</p>
+
+*The finished figure is an English edition of the existing ParaInk apparatus drawing. In the inset, water passes through the paper while sand stays on its upper face.*
+
+<!-- AGENT-READABLE DIAGRAM SUMMARY: Both prompts are teaching examples. Step 01 pairs a description with a supplied reference of undocumented origin. Step 02 pairs a revision request with the approved English figure, typeset from the existing apparatus drawing. The inset shows the same separation at the filter-paper surface. -->
 
 ### B. Restructure mechanism diagrams
 
@@ -62,8 +80,7 @@ The [original forest exchange diagram](assets/readme/comparisons/forest-exchange
   <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/forest-exchange-comparison-asymmetric.png"><picture>
     <source media="(max-width: 600px)" srcset="assets/readme/comparisons/forest-exchange-comparison-stack.png">
     <img src="assets/readme/comparisons/forest-exchange-comparison-asymmetric.svg" width="838" alt="Forest exchange before and after. The redraw aligns two labelled heat-flux branches between the radiation arrows and the wind profile.">
-  </picture></a><br>
-  <sub><a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/forest-exchange-comparison-asymmetric.png">View full-size image</a> · <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/forest-exchange-comparison-stack.png">View full-size mobile layout</a></sub>
+  </picture></a>
 </p>
 
 *The [two heat-flux branches](assets/readme/comparisons/forest-exchange-mobile.png) share aerodynamic resistance (rₐ), and only the latent heat branch includes surface resistance (rₛ).*
