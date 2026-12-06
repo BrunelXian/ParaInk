@@ -10,7 +10,7 @@
 
 [![Release v0.4.0][release-badge]][release] [![Codex Skill][skill-badge]](plugins/paraink/skills/paraink/SKILL.md) [![Public Preview][preview-badge]](CHANGELOG.md)
 
-[Installation](https://github.com/BrunelXian/ParaInk/blob/v0.4.0/README.md#install-in-codex) · [Try it](https://github.com/BrunelXian/ParaInk/blob/v0.4.0/README.md#try-it) · [Explore source](plugins/paraink/)
+[Installation](#install-in-codex) · [Try it](#try-it--your-first-figure) · [Explore source](plugins/paraink/)
 
 [release]: https://github.com/BrunelXian/ParaInk/releases/tag/v0.4.0
 [release-badge]: https://img.shields.io/badge/Release-v0.4.0-426965?labelColor=495650
@@ -93,29 +93,36 @@ The filtration sketch follows six stages, including a visual check of the filter
   <img src="assets/readme/workflow.svg" width="600" alt="A filtration sketch moves through Assess, Complete, Design, Render, Critique and Deliver.">
 </p>
 
-## Install in Codex
+## 3. Installation & Quick Start
 
-Use a Codex client whose CLI offers `codex plugin marketplace add`. Run these commands from any working directory.
+From installation to your first editable scientific figure.
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/quick-start/water-cycle.png"><img src="assets/readme/quick-start/water-cycle.svg" width="1024" alt="Install ParaInk in Codex, ask it to draw the water cycle, and receive an editable SVG with Python and JSON source files."></a>
+</p>
+
+<!-- AGENT-READABLE DIAGRAM SUMMARY: Install → Ask → Create illustrates a typical workflow. A Codex terminal represents installation. A chat bubble shows how to describe a figure, revise a sketch or develop an idea. The example SVG traces rain, runoff into a lake and evaporation, with Python and JSON files alongside it. -->
+
+### Install in Codex
+
+Use a Codex client whose CLI supports the following plugin commands.
 
 ```sh
 codex plugin marketplace add BrunelXian/ParaInk --ref main
 codex plugin add paraink@paraink-preview
-codex plugin list --marketplace paraink-preview --json
 ```
 
-In the last command's output, look for `paraink@paraink-preview` with `installed: true` and `enabled: true`. Start a new Codex chat and ask it to use ParaInk. The repository marketplace installs the skill and its style guide. The gallery images live outside the plugin package.
+To verify the installation, run `codex plugin list --marketplace paraink-preview --json` and look for `paraink@paraink-preview` with `installed: true` and `enabled: true`.
 
-## Try it
+### Try it — Your first figure
 
-- Use ParaInk to illustrate how gravity filtration separates sand from water.
-- Use ParaInk to draw a water-treatment process from intake to storage.
-- Use ParaInk to redraw my attached diagram, preserving its labels and connections.
+Paste this prompt into a new Codex chat.
 
-## Outputs and preview scope
+> Use ParaInk to draw the water cycle. Show evaporation, condensation, precipitation and runoff in a restrained hand-drawn scientific illustration. Deliver an editable SVG with reproducible Python and JSON source files.
 
-For a new figure, ParaInk defaults to editable SVG. Keep the accompanying Python renderer and JSON configuration to reproduce it. Change labels, colors and layout settings in the JSON, then run the figure's renderer. A figure may include a separate Python file for its illustrations.
+Ask for changes in the same chat using everyday language.
 
-Version 0.4.0 guides Codex through inspecting a rendered preview and revising it when the change improves readability or scientific clarity. Rendering needs a suitable Python environment and preview tools on the machine running Codex. Text metrics can vary with the fonts and SVG viewer. Review scientific assumptions, measurements and conclusions before using a figure in a publication.
+To reproduce the figure, edit the JSON and rerun the Python renderer. You’ll need a suitable Python environment and an SVG viewer. Text spacing can vary with the fonts and viewer. Check scientific assumptions, measurements and conclusions before publication.
 
 If a connection is misleading, a label is hard to read, or installation fails, please include the prompt, Codex version and a shareable example in a [GitHub issue](https://github.com/BrunelXian/ParaInk/issues).
 
