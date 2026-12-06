@@ -59,11 +59,11 @@ The [original gravity filtration diagram](assets/readme/comparisons/gravity-filt
 The [original forest exchange diagram](assets/readme/comparisons/forest-exchange-before.png) places several vertical labels above the trees. The [redraw](assets/readme/comparisons/forest-exchange-after.png) groups radiation, heat exchange and wind from left to right along the canopy.
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/forest-exchange-comparison.png"><picture>
+  <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/forest-exchange-comparison-asymmetric.png"><picture>
     <source media="(max-width: 600px)" srcset="assets/readme/comparisons/forest-exchange-comparison-stack.png">
-    <img src="assets/readme/comparisons/forest-exchange-comparison.png" width="838" alt="Forest exchange before and after. The redraw aligns two labelled heat-flux branches between the radiation arrows and the wind profile.">
+    <img src="assets/readme/comparisons/forest-exchange-comparison-asymmetric.svg" width="838" alt="Forest exchange before and after. The redraw aligns two labelled heat-flux branches between the radiation arrows and the wind profile.">
   </picture></a><br>
-  <sub><a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/forest-exchange-comparison.png">View full-size image</a> · <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/forest-exchange-comparison-stack.png">View full-size mobile layout</a></sub>
+  <sub><a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/forest-exchange-comparison-asymmetric.png">View full-size image</a> · <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/comparisons/forest-exchange-comparison-stack.png">View full-size mobile layout</a></sub>
 </p>
 
 *The [two heat-flux branches](assets/readme/comparisons/forest-exchange-mobile.png) share aerodynamic resistance (rₐ), and only the latent heat branch includes surface resistance (rₛ).*
