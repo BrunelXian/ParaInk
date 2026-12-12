@@ -47,10 +47,20 @@ These cards illustrate product capabilities. No experimental data are plotted.
 ### How ParaInk Works
 
 <p align="center">
-  <a href="assets/readme/workflow.svg"><img src="assets/readme/workflow.svg" width="1060" alt="Six stages from Assess through Complete, Design, Render and Critique to Deliver. A dashed arrow returns from Critique to Design for revision if needed."></a>
+  <a href="assets/readme/workflow.png"><picture>
+    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/readme/workflow-mobile-dark.svg">
+    <source media="(max-width: 767px)" srcset="assets/readme/workflow-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/workflow-dark.svg">
+    <img src="assets/readme/workflow.svg" width="1060" alt="ParaInk follows six stages from Assess through Complete, Design, Render and Critique to Deliver. Only figures that need revision return from Critique to Design.">
+  </picture></a>
 </p>
 
-<!-- AGENT-READABLE DIAGRAM SUMMARY: The six stages run left to right. Critique leads to Deliver when the figure is ready. The dashed “Revise if needed” arrow returns to Design. -->
+<!-- AGENT-READABLE DIAGRAM SUMMARY: How ParaInk Works
+1 Assess the text, workflow or reference. 2 Complete missing details. 3 Design the visual relationships.
+4 Render with Python and JSON. 5 Critique the figure at reading size. 6 Deliver the editable SVG and source files.
+The solid arrow leads directly from Critique to Deliver when the figure is ready.
+The dashed “Revise if needed” arrow returns from Critique to Design only for revisions, followed by Render and Critique again.
+-->
 
 ### A. Text to Figure — Gravity Filtration
 

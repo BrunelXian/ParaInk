@@ -1,0 +1,164 @@
+{
+  "layout": {
+    "width": 1060,
+    "height": 301,
+    "narrowWidth": 526,
+    "narrowHeight": 560,
+    "card": [
+      144,
+      228
+    ],
+    "pitch": 178,
+    "margin": 13,
+    "narrowGap": 78,
+    "iconY": 116,
+    "nameY": 58,
+    "captionY": 185,
+    "leading": 24,
+    "pngScale": 3
+  },
+  "typography": {
+    "heading": 26.4,
+    "zhHeading": 27,
+    "caption": 17.5,
+    "zhCaption": 18,
+    "number": 19,
+    "return": 21
+  },
+  "fonts": {
+    "display": [
+      "Comic Neue",
+      700,
+      "ComicNeue-700.woff2",
+      "ComicNeue-OFL.txt"
+    ],
+    "body": [
+      "Lato",
+      400,
+      "Lato-400.woff2",
+      "Lato-OFL.txt"
+    ],
+    "han": [
+      "ParaInk WenKai",
+      400,
+      "WenKai.woff",
+      "WenKai-OFL.txt"
+    ]
+  },
+  "themes": {
+    "light": {
+      "paper": "#FFFEFA",
+      "ink": "#292D2B",
+      "body": "#384744",
+      "blue": "#E6F1F8",
+      "green": "#E9F4E5",
+      "sheet": "#FFFEFA",
+      "soft": "#F4F8F0",
+      "edge": "#657772",
+      "water": "#ACD1E6",
+      "blueInk": "#41667C",
+      "leaf": "#A9D2A3",
+      "leafLight": "#D2E9C6",
+      "greenInk": "#39654D",
+      "gold": "#F4D38C",
+      "amber": "#98642C",
+      "shade": "#D0E1EC",
+      "violet": "#755984",
+      "coral": "#E6AC88"
+    },
+    "dark": {
+      "paper": "#20252B",
+      "ink": "#F0EEE4",
+      "body": "#E0E8E6",
+      "blue": "#2B4050",
+      "green": "#2D443E",
+      "sheet": "#222E36",
+      "soft": "#24352F",
+      "edge": "#A9BDB7",
+      "water": "#507F98",
+      "blueInk": "#BDDDFA",
+      "leaf": "#679A72",
+      "leafLight": "#456E53",
+      "greenInk": "#BADEBA",
+      "gold": "#886A3E",
+      "amber": "#FFD28A",
+      "shade": "#3E596B",
+      "violet": "#D7BDEB",
+      "coral": "#C58C67"
+    }
+  },
+  "en": {
+    "title": "How ParaInk Works",
+    "desc": "ParaInk assesses text, a workflow or a reference image, fills in missing details and designs the visual relationships. Python and JSON generate a figure for review at its intended reading size. A ready figure goes straight to delivery with its editable SVG and source files. The dashed “Revise if needed” arrow leads from Critique back to Design only when a change is needed. The revised figure is rendered and checked again.",
+    "loop": "Revise if needed",
+    "cards": [
+      [
+        "Assess",
+        "Text, workflow",
+        "or reference"
+      ],
+      [
+        "Complete",
+        "Fill in missing",
+        "details"
+      ],
+      [
+        "Design",
+        "Map the key",
+        "relationships"
+      ],
+      [
+        "Render",
+        "Draw with",
+        "Python + JSON"
+      ],
+      [
+        "Critique",
+        "Review at",
+        "reading size"
+      ],
+      [
+        "Deliver",
+        "Editable SVG",
+        "and source"
+      ]
+    ]
+  },
+  "zh-CN": {
+    "title": "ParaInk 如何工作",
+    "desc": "评估文字、流程或参考图，补全关键信息，设计构图与图形关系，再用 Python 和 JSON 渲染插图。按实际阅读尺寸复审成图，通过后直接交付可编辑的 SVG 和源码。只有需要修改时，才沿“按需修订”虚线从复审返回设计，重新渲染并复审。",
+    "loop": "按需修订",
+    "cards": [
+      [
+        "评估",
+        "读懂文字、流程",
+        "或参考图"
+      ],
+      [
+        "补全",
+        "补齐缺失的",
+        "关键信息"
+      ],
+      [
+        "设计",
+        "梳理关系",
+        "规划构图"
+      ],
+      [
+        "渲染",
+        "用 Python 和",
+        "JSON 绘图"
+      ],
+      [
+        "复审",
+        "按阅读尺寸",
+        "检查成图"
+      ],
+      [
+        "交付",
+        "可编辑 SVG",
+        "及配套源码"
+      ]
+    ]
+  }
+}

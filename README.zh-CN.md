@@ -47,10 +47,19 @@ ParaInk 是一项 Codex 技能，可将科学概念和工作流程绘制成可�
 ### ParaInk 如何工作
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/BrunelXian/ParaInk/refs/heads/main/assets/readme/workflow-zh-CN-light.png"><img src="assets/readme/workflow-zh-CN-light.svg" width="1060" alt="从左到右依次为评估、补全、设计、渲染、复审和交付。标有“按需修订”的虚线箭头从复审返回设计。"></a>
+  <a href="assets/readme/workflow-zh-CN-light.png"><picture>
+    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/readme/workflow-mobile-zh-CN-dark.svg">
+    <source media="(max-width: 767px)" srcset="assets/readme/workflow-mobile-zh-CN-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/workflow-zh-CN-dark.svg">
+    <img src="assets/readme/workflow-zh-CN-light.svg" width="1060" alt="ParaInk 依次完成评估、补全、设计、渲染、复审和交付。复审通过后直接交付可编辑的 SVG 和源码，只有需要修改时才返回设计。">
+  </picture></a>
 </p>
 
-<!-- AGENT-READABLE DIAGRAM SUMMARY: 六个阶段从左向右排列。插图通过复审后即可交付；如果需要修订，则沿虚线返回设计，重新渲染并复审。 -->
+<!-- AGENT-READABLE DIAGRAM SUMMARY: ParaInk 如何工作
+1 评估文字、流程或参考图。2 补全缺失的关键信息。3 设计构图，梳理图形关系。
+4 用 Python 和 JSON 渲染插图。5 按实际阅读尺寸复审成图。6 交付可编辑的 SVG 和源码。
+复审通过后沿实线直接交付。仅在需要修改时，沿“按需修订”虚线从复审返回设计，重新渲染并复审。
+-->
 
 ### A. 文本生成图片 — 重力过滤
 
