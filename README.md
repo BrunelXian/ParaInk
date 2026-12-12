@@ -8,16 +8,16 @@
 
 *Hand-drawn by design. Reproducible by code.*
 
-[![Release v0.4.0][release-badge]][release] [![Codex Skill][skill-badge]](plugins/paraink/skills/paraink/SKILL.md) [![Public Preview][preview-badge]](CHANGELOG.md)
+[![Release v1.0.1][release-badge]][release] [![Codex Skill][skill-badge]](plugins/paraink/skills/paraink/SKILL.md) [![Changelog][changelog-badge]](CHANGELOG.md)
 
 [Installation](#install-in-codex) · [Try it](#try-it--your-first-figure) · [Explore source](plugins/paraink/)
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-[release]: https://github.com/BrunelXian/ParaInk/releases/tag/v0.4.0
-[release-badge]: https://img.shields.io/badge/Release-v0.4.0-426965?labelColor=495650
+[release]: https://github.com/BrunelXian/ParaInk/releases/tag/v1.0.1
+[release-badge]: https://img.shields.io/badge/Release-v1.0.1-426965?labelColor=495650
 [skill-badge]: https://img.shields.io/badge/Codex_Skill-556B55
-[preview-badge]: https://img.shields.io/badge/Public_Preview-80653D
+[changelog-badge]: https://img.shields.io/badge/Changelog-80653D
 
 </div>
 
@@ -48,9 +48,7 @@ These cards illustrate product capabilities. No experimental data are plotted.
 
 <p align="center">
   <a href="assets/readme/workflow.png"><picture>
-    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/readme/workflow-mobile-dark.svg">
     <source media="(max-width: 767px)" srcset="assets/readme/workflow-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/workflow-dark.svg">
     <img src="assets/readme/workflow.svg" width="1060" alt="ParaInk follows six stages from Assess through Complete, Design, Render and Critique to Deliver. Only figures that need revision return from Critique to Design.">
   </picture></a>
 </p>

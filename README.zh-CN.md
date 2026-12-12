@@ -8,16 +8,16 @@
 
 *手绘风格，代码复现。*
 
-[![发布版本 v0.4.0][release-badge]][release] [![Codex 技能][skill-badge]](plugins/paraink/skills/paraink/SKILL.md) [![公开预览版][preview-badge]](CHANGELOG.md)
+[![发布版本 v1.0.1][release-badge]][release] [![Codex 技能][skill-badge]](plugins/paraink/skills/paraink/SKILL.md) [![更新日志][changelog-badge]](CHANGELOG.md)
 
 [安装](#在-codex-中安装) · [试一试](#试一试绘制第一张图) · [查看源码](plugins/paraink/)
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-[release]: https://github.com/BrunelXian/ParaInk/releases/tag/v0.4.0
-[release-badge]: https://img.shields.io/badge/Release-v0.4.0-426965?labelColor=495650
+[release]: https://github.com/BrunelXian/ParaInk/releases/tag/v1.0.1
+[release-badge]: https://img.shields.io/badge/Release-v1.0.1-426965?labelColor=495650
 [skill-badge]: https://img.shields.io/badge/Codex_Skill-556B55
-[preview-badge]: https://img.shields.io/badge/Public_Preview-80653D
+[changelog-badge]: https://img.shields.io/badge/Changelog-80653D
 
 </div>
 
@@ -48,9 +48,7 @@ ParaInk 是一项 Codex 技能，可将科学概念和工作流程绘制成可�
 
 <p align="center">
   <a href="assets/readme/workflow-zh-CN-light.png"><picture>
-    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/readme/workflow-mobile-zh-CN-dark.svg">
     <source media="(max-width: 767px)" srcset="assets/readme/workflow-mobile-zh-CN-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/workflow-zh-CN-dark.svg">
     <img src="assets/readme/workflow-zh-CN-light.svg" width="1060" alt="ParaInk 依次完成评估、补全、设计、渲染、复审和交付。复审通过后直接交付可编辑的 SVG 和源码，只有需要修改时才返回设计。">
   </picture></a>
 </p>
